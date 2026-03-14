@@ -1,0 +1,13 @@
+{
+  "name": "create-website-template",
+  "version": "1.0.1",
+  "type": "module",
+  "bin": {
+    "create-website-template": "bin/cli.js"
+  },
+  "dependencies": {
+    "degit": "^2.8.4",
+    "kolorist": "^1.8.0",
+    "prompts": "^2.4.2"
+  }
+}
